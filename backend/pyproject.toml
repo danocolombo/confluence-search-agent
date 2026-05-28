@@ -1,0 +1,17 @@
+[project]
+name = "confluence-search-agent"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "crewai>=0.28",
+    "crewai-tools>=0.1",
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+    "httpx>=0.27",
+    "python-dotenv>=1.0",
+    "pydantic>=2.6",
+    "openai>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-asyncio", "httpx"]
